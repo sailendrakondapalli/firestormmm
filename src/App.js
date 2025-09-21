@@ -1,4 +1,3 @@
-// src/App.js
 import { useState } from "react";
 import axios from "axios";
 
@@ -6,9 +5,7 @@ function App() {
   const [url, setUrl] = useState("");
   const [issues, setIssues] = useState([]);
   const [screenshot, setScreenshot] = useState(null);
-  const [loading, setLoading] = useState(false);
-
-  // Generate realistic impact description
+  const [loading, setLoading] = useState(fal
   const getRealImpact = (issueMessage, elementText = "") => {
     const text = elementText.toLowerCase();
     if (issueMessage.includes("Hidden")) return "Users cannot find important actions like canceling subscriptions or declining offers. They may get frustrated or trapped.";
