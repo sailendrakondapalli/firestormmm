@@ -36,3 +36,17 @@
     transform: rotate(360deg);
   }
 }
+
+
+/* Apply small caps to all headings */
+h1, h2, h3, h4, h5, h6 {
+  font-variant: small-caps;
+}
+
+/* Optional: add padding inside the page wrapper */
+.page-wrapper {
+  padding: 40px;          /* space inside the page */
+  border-radius: 15px;    /* rounded corners */
+  background: #fff;       /* white background */
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08); /* subtle shadow */
+}
